@@ -32,7 +32,7 @@ A real-time chat application backend built with Node.js, Express, and Socket.IO,
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/MuhammadYaafay/GroutChatApp_API.git
+   git clone https://github.com/MuhammadYaafay/Novus-ChatApp_API.git
    cd Novus-ChatApp_API
    ```
 
@@ -127,7 +127,7 @@ A real-time chat application backend built with Node.js, Express, and Socket.IO,
 
 ## License
 
-This project is licensed under the ISC License - see the [LICENSE](LICENSE) file for details.
+Released under the ISC License.
 
 ## Acknowledgments
 
